@@ -1,0 +1,1 @@
+# Szoftvertechnol-gia-gyakorlat
